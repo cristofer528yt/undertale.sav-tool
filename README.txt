@@ -1,0 +1,2 @@
+This Python script allows you to convert Undertale save files between the undertale.sav format and individual files (file0, file9, undertale.ini). 
+It provides functionality to both compile individual files into a single undertale.sav and decompile undertale.sav into separate files.
